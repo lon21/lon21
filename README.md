@@ -43,9 +43,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript   2 hrs 11 mins         ███████████████████████▒░   93.62 %
-Other        8 mins                █▓░░░░░░░░░░░░░░░░░░░░░░░   06.28 %
-HTML         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
